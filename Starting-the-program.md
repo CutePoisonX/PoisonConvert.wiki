@@ -1,4 +1,5 @@
-When you start the program the first time, you can either use the provided configuration file and settings-file or start the program without any of them. In the second case, you will get a warning that PoisonConvert does not find the files. This is normal behaviour. If you want to use the provided files, make sure to place them in the same folder as the executable is (there is no option to configure another path to those files yet). The default config-file is 'EmptyConfig'. You should get no warning when executing the program with the provided files.
+When you start the program the first time, you can either use the provided configuration file (located in the 'Config-files'-folder) and settings-file or start the program without any of them. In the second case, you will get a warning that PoisonConvert does not find the files. This is normal behaviour. If you want to use the provided files, make sure to place them in the same folder as the executable is (there is no option to configure another path to those files yet). The default config-file is 'EmptyConfig'. You should get no warning when executing the program with the provided files.
+
 While converting, PoisonConvert creates the following two temporary files in the same location as the executable:
 
 "poisonXfileslist" - contains filenames of the movies
