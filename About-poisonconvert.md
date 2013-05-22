@@ -1,0 +1,2 @@
+The program was designed to do a batch-conversion of movies on Synology NAS-Systems. The whole program should be considered as beta-software, so occuring bugs are not exluded but very likely. I do not take any responsibility for any harm done by the program. It is free and open source. Please report any bugs you discover so we can improve this software together.
+This wiki was written to descirbe the functions in version 1.2.1.
