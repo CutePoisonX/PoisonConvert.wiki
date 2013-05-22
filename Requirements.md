@@ -1,0 +1,2 @@
+The software requires: ffmpeg, ffprobe and qt-faststart (qt-faststart is only needed, when the optimze-setting is enabled).
+Installing these tools on Synology-NAS-systems is explained in the "First Steps"-section.
