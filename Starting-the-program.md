@@ -6,7 +6,7 @@ While converting, PoisonConvert creates the following two temporary files in /op
 
 "poisonXprobelist" - contains parameters of the file that is processed now
 
-To go straight to the main-screen, you can start PoisonConvert as followed.
+To go straight to the main-screen, you can start PoisonConvert with:
 `poisonconvert`
 
 To directly start a conversion with a specified config-file, add the parameter 'start' to  the program:
