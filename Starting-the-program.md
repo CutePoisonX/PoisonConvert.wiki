@@ -1,4 +1,4 @@
-When you start the program the first time, you can either use the provided configuration file (located in the 'Config-files'-folder) and settings-file or start the program without any of them. In the second case, you will get a warning that PoisonConvert does not find the files. Also, you will see a message that the settings-file was created in /opt/etc/. This is normal behaviour.
+When you start the program the first time, you can either use the provided configuration file (located in the 'Config-files'-folder) or start the program without any of them. In any case, you will get a warning that PoisonConvert does not find the files - please provide the path to the config-files in the settings. Also, you will see a message that the settings-file was created in /opt/etc/. This is normal behaviour.
 
 While converting, PoisonConvert creates the following two temporary files in /opt/tmp/:
 
