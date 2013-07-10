@@ -3,6 +3,7 @@ When you start the program the first time, you can either use the provided confi
 While converting, PoisonConvert creates the following two temporary files in /opt/tmp/:
 
 "poisonXfileslist" - contains filenames of the movies
+
 "poisonXprobelist" - contains parameters of the file that is processed now
 
 To go straight to the main-screen, you can start PoisonConvert as followed.
