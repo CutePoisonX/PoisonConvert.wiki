@@ -23,7 +23,7 @@ Rules contain the following parameters:
 * Codec
 * Language
 
-For each parameter, you can choose the following options (substitue "value" with your preference) :
+For each parameter, you can choose the following options (substitute "[value]" with your preference) :
 
 * `not[value]`	   
 if you write "not" before the value, the program will look for streams that do not contain "value". This corresponds to a logical not-operator.
@@ -56,7 +56,7 @@ Targets contain the following parameters:
 ### Subitlestream
 * Codec
 
-For each parameter, you can choose the following options (substitue "value" with your preference) :
+For each parameter, you can choose the following options (substitue "[value]" with your preference) :
 
 * `copy`
 this will explicitly tell ffmpeg to copy the parameter. If you write 'copy' for the parameter 'codec', the whole stream will be copied.
