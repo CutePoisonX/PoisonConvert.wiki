@@ -26,7 +26,7 @@ Rules contain the following parameters:
 For each parameter, you can choose the following options (substitute "[value]" with your preference) :
 
 * `not[value]`	   
-if you write "not" before the value, the program will look for streams that do not contain "value". This corresponds to a logical not-operator.
+if you write "not" before the value, the program will look for streams that do not contain "value". This corresponds to a logical not-operator. E.g.: noth264 is actually processed as "no files with h264 video codec"
 
 * `-` 	         
 if you only write "-", this parameter will be ignored
