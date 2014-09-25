@@ -1,1 +1,3 @@
 If you have finished configuring, the program is ready for converting. Make sure to place all movies that you want to convert in the directory that you specified in the settings menu. If you start PoisonConvert either with the parameter „start“ or with the filenames of config-files, it will scan the directory for movies that match your entered parameters. For each movie, PoisonConvert will create a logfile that contains ffmpeg-output. The original file gets the file-extension „.old“ (if the delete-setting is enabled, the original file will be deleted).
+
+Note: one recommended usage is to create a cron job and invoke PoisonConvert every night so that all movies are already converted when you wake up.
