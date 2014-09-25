@@ -15,14 +15,26 @@ This command will lead you to the settings-menu. If you start the program the fi
 ## The settings-menu
 In settings-menu, you will get a list of your current settings. You can change them by entering one of the yellow commands on the left.
 
-* `filename`
-Enter the filename of the config-file that you want to edit in the config-menu. This file will also be used as the default-config file if you start the program with the parameter 'start'. After you specified the filename you will have to restart PoisonConvert for changes to take effect. Note: If the config-file does not exist, PoisonConvert will create it as soon as you add a new rule or target.
+* `config-file`
+Enter the filename of the config-file that you want to edit in the config-menu. This file will also be used as the default-config file if you start the program with the parameter 'start'. Note: If the config-file does not exist, PoisonConvert will create it as soon as you add a new rule or target.
+
+* `config-path`
+Path to your config file.
 
 * `delete`
-This setting will tell the program to delete the original file after a successful conversion. This is only recommended, if you are using the program for a while now and didn´t experience any bugs, etc. Otherwise it is clearly recommended you to turn this setting off.
+This setting will tell the program to delete the original file after a successful conversion.
 
-* `stream`
+* `optimize`
 You can optimize mov, mp4 and m4v files for streaming with qt-faststart. This puts the moov-atom at the front so the stream can start faster.
+
+* `log-path`
+Path to where the log files will be saved.
+
+* `movies-path`
+Path in which PoisonConvert will look for movies to process. Note: PoisonConvert also searches in subdirectories.
+
+* `destination`
+Path to where successful movies will be saved.
 
 ## The config-menu		￼
 In this menu, you can manage your rules and targets. If you want to create a new rule, make sure to have at least created one target. Otherwise you will get an error.
