@@ -8,14 +8,15 @@ OS X).
 
  Password: Your admin-password
 
-## Download developer tools via ipkg
-Make sure you have ipkg installed on the diskstation. Numerous tutorials can be found on the web.  If you have done that, install the developer-tools:
+## Install ipkg
+Make sure you have ipkg installed on the DiskStation. Numerous tutorials can be found on the web (like: [link](http://forum.synology.com/wiki/index.php/Overview_on_modifying_the_Synology_Server,_bootstrap,_ipkg_etc)).  If you have done that, install ipkgs bash:
 
 `ipkg update`
 
-`ipkg install optware-devel`
+`ipkg install bash`
 
 ## Compilling ffmpeg 
-The program needs ffmpeg installed on your DiskStation. Unfortunately, in most cases, there is an outdated version of ffmpeg installed that doesn´t understand the „new“ syntax (e.g. „-c:a“ instead of „acodec“). I´ve written a tutorial on how to compile a newer version of ffmpeg on the diskstation for the DS 213 and similar models that use the same arm-processor. However, if you have another NAS and a little linux-knowledge, adapting the guide should not be a problem. There are some tutorials for other processors on the web as well. Here is a link to my tutorial:
-http://forum.synology.com/enu/viewtopic.php?f=37&t=64609
+The program needs ffmpeg installed on your DiskStation. Unfortunately, in most cases, there is an outdated version of ffmpeg installed that doesn´t understand the „new“ syntax (e.g. „-c:a“ instead of „acodec“). So you have to install ffmpeg yourself. In order to simplify this process, I've written a script that installs ffmpeg together with libx264 and libfaac on Synology DiskStation. Please check out this thread:
+[Automatic installation of x264, ffmpeg, etc...](http://forum.synology.com/enu/viewtopic.php?f=37&t=89787&sid=d8538ee9b91e1430a41102ff059f2130).
+
 Compiling ffmpeg will bring you ffprobe and qt-faststart on the DiskStastion too.
