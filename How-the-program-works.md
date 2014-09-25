@@ -26,10 +26,10 @@ Rules contain the following parameters:
 For each parameter, you can choose the following options (substitute "[value]" with your preference) :
 
 * `not[value]`	   
-if you write "not" before the value, the program will look for streams that do not contain "value". This corresponds to a logical not-operator. E.g.: noth264 is actually processed as "no files with h264 video codec"
+if you write "not" before the value, the program will look for streams that do not contain "value". This corresponds to a logical not-operator. E.g.: noth264 is actually processed as "no files with h264 video codec". Please notice that there is not space between "not" and the actual value. Attention: the container parameter does does not support the not[value] syntax!
 
 * `-` 	         
-if you only write "-", this parameter will be ignored
+if you only write "-", this parameter will be ignored (at best translated with "any"). E.g. if you write "-" for the codec, every possible codec is matched. Note: if you specify "-" for the container, PoisonConvert analyzes every file it finds since the container corresponds to the file extension.
 
 * `[value]`	   
 if you do not write one of the options listed above, the program will look after streams that contain the parameter "value"
@@ -75,8 +75,11 @@ You can define more rules than one. Every rule gets a specific priority. The pro
 
 ## How a matching stream is identified
 
-The program will only process a file if ALL parameters of ONE CATEGORY (video, audio or subtitles) are matching. However, if a compatible videostream (all video-parameters are matching) is detected but there is no matching audiostream, the file will be converted anyway. This allows more complex conversion-options (see chapter: advanced conversion). 
+The program will only process a file if ALL parameters of ONE CATEGORY (video, audio or subtitles) are matched. However, if a compatible videostream (all video-parameters are matching) is detected but there is no matching audiostream, the file will be converted anyway. This allows more complex conversion-options (see chapter: advanced conversion). 
 
 Summarized: 
 * Parameters of one category follow a logical AND-operation.
 * Categories themself follow a logical OR-operation.
+
+
+Make sure you generate at least one rule for each category because if you do not specify a rule for the subtitles for example, they simply will not be converted. So only leave out subtitle rules if you don't want to have any subtitles at all (the same applies for the audio-stream).
