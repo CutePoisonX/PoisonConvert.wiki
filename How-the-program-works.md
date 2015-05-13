@@ -26,7 +26,7 @@ Rules contain the following parameters:
 For each parameter, you can choose the following options (substitute "[value]" with your preference) :
 
 * `not[value]`	   
-if you write "not" before the value, the program will look for streams that do not contain "value". This corresponds to a logical not-operator. E.g.: noth264 is actually processed as "no files with h264 video codec". Please notice that there is not space between "not" and the actual value. Attention: the container parameter does does not support the not[value] syntax!
+if you write "not" before the value, the program will look for streams that do not contain "value". This corresponds to a logical not-operator. E.g.: noth264 is actually processed as "no files with h264 video codec". Please notice that there is no space between "not" and the actual value. Attention: the container parameter does only support the not[value] syntax in versions 1.4.1 and later!
 
 * `-` 	         
 if you only write "-", this parameter will be ignored (at best translated with "any"). E.g. if you write "-" for the codec, every possible codec is matched. Note: if you specify "-" for the container, PoisonConvert analyzes every file it finds since the container corresponds to the file extension.
