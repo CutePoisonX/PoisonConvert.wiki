@@ -4,7 +4,7 @@ Your current settings are displayed on the top with the description in black and
 Type any name of a setting to change its value.
 The settings get applied immediately but are only saved in the current session. If you want to save the setting for the future, leave the settings-menu and write "y" if PoisonConvert asks you to remember the settings for the next time.
 
-The following settings are available:
+## List of settings
 ### config-file
 The filename of the config-file that you want to use. Note that this is only the filename without the path (which is specified by the setting: config-path). If you enter the filename of a file that does not exist, PoisonConvert displays a warning that it doesn't exist if you leave the settings-menu.
 
